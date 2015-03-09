@@ -1,0 +1,3 @@
+De individer/grupper som kommer att besöka hemsidan är elever runt 15-16 år gamla, som har gått ut grundskolan. Det är personer som har framförallt intresse inom fordon och som vill utöka sina fordonskunskaper. Detta är då elever som vill gå i en yrkeslinje för att komma in i arbetslivet så snabbt som möjligt.
+
+Fordonsgymnasiet har också ett antal individer runt 30-50 åldern som besöker hemsidan för att kolla om sina barn har valt en bra gymnasium. Detta leder då till att av vår andra målgrupp är elevers föräldrar för att vi i fordonsgymnasiet vill att föräldrarna ska tycka att hemsidan ser bra som därmed härleder till att skolan är bra för deras barn.  
