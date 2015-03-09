@@ -1,1 +1,1 @@
-Hemsidan som jag ska göra är inriktad för en fordonsgymnasium. Denna Gymnasium är specificerat för elever med intresse för fordon inom alla sorters fordon. 
+Hemsidan som jag ska göra är inriktad för ett fordonsgymnasium. Denna Gymnasium är specificerat för elever med intresse för fordon inom alla sorters fordon och de som vill utöka sin fordonskunskap. 
