@@ -1,0 +1,3 @@
+Stegge är 17 år gammal och studerar i sjödalsgymnasiet för en högskoleförberedande yrke inom juridik. Han har alltid haft ett intresse inom juridik men därmed också fordon. Stegge har alltid tyckt att juridik linjen varit för stressande för honom eftersom all prov och hemläxor som de får. På grund av det har Stegge hamnat efter och funderar på om han någonsin kommer hinna ikapp studierna, detta är något Stegge ogillar väldigt mycket. Han har funderat länge på att byta linje men är inte säker. Stegges föräldrar stöder honom fullt ut och rekommenderar honom att byta till något annat som han har intresse för, som fordon. 
+
+Mål: Att hjälpa Stegge hitta den bästa fordonsgymnasiet för honom. 
